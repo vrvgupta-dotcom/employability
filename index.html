@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WTF Is Employability? — Vikas Gupta</title>
+<meta name="description" content="WTF Is Employability? — The Biggest Lie Told to Young India. A book by Vikas Gupta. There are not enough jobs, and 'employability' is the word we invented to avoid saying so.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700;900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 60px; }
+  body { background: #fafaf8; color: #0c0c0c; font-family: 'Libre Baskerville', Georgia, serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; }
+
+  /* hover states */
+  .link-logo:hover { color: #888; }
+  .link-nav:hover { color: #ccc; }
+  .btn-buy-red:hover { background: #b81414; }
+  .link-explore:hover { color: #888; border-bottom-color: #666; }
+  .btn-buy-white:hover { background: #f0ede6; }
+  .link-linkedin:hover { color: #b81414; }
+  .link-portfolio:hover { color: #555; }
+  .link-inline-red:hover { color: #ff4444; }
+  .footer-link:hover { color: #666; }
+  .footer-author-link:hover { color: #888; }
+
+  /* mobile menu */
+  .mobile-menu-btn { display: none; }
+  #mobile-menu { display: none; }
+  #mobile-menu.open { display: flex; }
+
+  @media (max-width: 768px) {
+    .hero-grid { grid-template-columns: 1fr !important; }
+    .hero-cover-wrap { text-align: center; }
+    .hero-cover { max-width: 280px !important; margin: 0 auto; }
+    .desktop-nav { display: none !important; }
+    .mobile-menu-btn { display: flex !important; }
+    .cards-grid { grid-template-columns: 1fr !important; }
+    .about-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
+    .contact-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
+    .section-pad { padding: 72px 24px !important; }
+    .header-pad { padding: 0 20px !important; }
+    .hero-pad { padding: 48px 24px 72px !important; }
+    .stat-num { font-size: 56px !important; }
+    .hero-h1 { font-size: 48px !important; }
+    .closing-text { font-size: 28px !important; }
+    .footer-inner { flex-direction: column; gap: 20px; align-items: flex-start !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- FIXED HEADER -->
+<header style="position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: #0c0c0c; height: 60px; border-bottom: 1px solid #1e1e1e;">
+  <div class="header-pad" style="max-width: 1280px; margin: 0 auto; height: 100%; display: flex; align-items: center; justify-content: space-between; padding: 0 40px;">
+    <a href="https://author.vikasgupta.world" target="_blank" rel="noopener" class="link-logo" style="font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #555; text-transform: uppercase; display: flex; align-items: center; gap: 6px;">
+      <span style="color: #d01616;">↗</span> Vikas Gupta
+    </a>
+    <nav class="desktop-nav" style="display: flex; align-items: center; gap: 28px;">
+      <a href="#the-lie" class="link-nav" style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #555; text-transform: uppercase;">THE LIE</a>
+      <a href="#the-truth" class="link-nav" style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #555; text-transform: uppercase;">THE TRUTH</a>
+      <a href="#the-playbook" class="link-nav" style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #555; text-transform: uppercase;">THE PLAYBOOK</a>
+      <a href="#about" class="link-nav" style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #555; text-transform: uppercase;">ABOUT</a>
+      <a href="#contact" class="link-nav" style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #555; text-transform: uppercase;">CONTACT</a>
+      <a href="https://www.amazon.in/dp/B0HG6WB2LG" target="_blank" rel="noopener" class="btn-buy-red" style="background: #d01616; color: #fff; font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; padding: 9px 20px; display: inline-block;">BUY ON KINDLE</a>
+    </nav>
+    <button id="mobile-menu-btn" class="mobile-menu-btn" style="background: none; border: none; color: #fff; cursor: pointer; flex-direction: column; gap: 5px; padding: 4px;" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span style="display: block; width: 22px; height: 2px; background: #888;"></span>
+      <span style="display: block; width: 22px; height: 2px; background: #888;"></span>
+      <span style="display: block; width: 22px; height: 2px; background: #888;"></span>
+    </button>
+  </div>
+  <div id="mobile-menu" style="background: #111; border-top: 1px solid #222; padding: 28px 24px; flex-direction: column; gap: 22px;">
+    <a href="#the-lie" style="font-family: 'Barlow Condensed'; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #bbb; text-transform: uppercase;">THE LIE</a>
+    <a href="#the-truth" style="font-family: 'Barlow Condensed'; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #bbb; text-transform: uppercase;">THE TRUTH</a>
+    <a href="#the-playbook" style="font-family: 'Barlow Condensed'; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #bbb; text-transform: uppercase;">THE PLAYBOOK</a>
+    <a href="#about" style="font-family: 'Barlow Condensed'; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #bbb; text-transform: uppercase;">ABOUT</a>
+    <a href="#contact" style="font-family: 'Barlow Condensed'; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; color: #bbb; text-transform: uppercase;">CONTACT</a>
+    <a href="https://www.amazon.in/dp/B0HG6WB2LG" target="_blank" rel="noopener" style="background: #d01616; color: #fff; font-family: 'Barlow Condensed'; font-size: 14px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; padding: 14px 24px; text-align: center; display: block;">BUY ON KINDLE ↗</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="hero" style="background: #0c0c0c; min-height: 100vh; display: flex; align-items: center; padding-top: 60px;">
+  <div class="hero-pad" style="max-width: 1280px; margin: 0 auto; width: 100%; padding: 72px 40px 80px;">
+    <div class="hero-grid" style="display: grid; grid-template-columns: 5fr 7fr; gap: 80px; align-items: center;">
+
+      <div class="hero-cover-wrap" style="position: relative;">
+        <div style="position: absolute; top: -10px; left: -10px; width: 3px; height: 96px; background: #d01616; z-index: 1;"></div>
+        <div style="position: absolute; top: -10px; left: -10px; width: 96px; height: 3px; background: #d01616; z-index: 1;"></div>
+        <img src="assets/book-cover.jpg" alt="WTF Is Employability? book cover by Vikas Gupta" class="hero-cover" style="width: 100%; max-width: 400px; display: block; box-shadow: 0 48px 140px rgba(0,0,0,0.9), 0 8px 32px rgba(208,22,22,0.15);">
+      </div>
+
+      <div style="color: #fff;">
+        <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #d01616; text-transform: uppercase; margin-bottom: 24px;">01 ↓ The Book</p>
+        <h1 class="hero-h1" style="font-family: 'Bebas Neue', sans-serif; font-size: clamp(52px, 6vw, 84px); line-height: 0.93; color: #fff; margin-bottom: 14px; letter-spacing: 0.02em;">WTF Is<br>Employability?</h1>
+        <p style="font-family: 'Barlow Condensed'; font-size: clamp(14px, 1.8vw, 18px); font-weight: 400; color: #555; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 48px; line-height: 1.4;">The Biggest Lie Told to Young India</p>
+        <div style="border-left: 3px solid #d01616; padding-left: 28px; margin-bottom: 52px;">
+          <p style="font-family: 'Bebas Neue'; font-size: clamp(26px, 3.2vw, 42px); color: #fff; line-height: 1.05; margin-bottom: 18px; letter-spacing: 0.02em;">You are not unemployable.<br>You never were.</p>
+          <p style="font-family: 'Libre Baskerville'; font-size: clamp(14px, 1.4vw, 16px); color: #777; line-height: 1.8; font-style: italic;">"There are not enough jobs — and 'employability' is the word we invented to avoid saying so."</p>
+        </div>
+        <div style="display: flex; gap: 20px; align-items: center; flex-wrap: wrap;">
+          <a href="https://www.amazon.in/dp/B0HG6WB2LG" target="_blank" rel="noopener" class="btn-buy-red" style="background: #d01616; color: #fff; font-family: 'Barlow Condensed'; font-size: 14px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; padding: 17px 40px; display: inline-block;">BUY ON KINDLE ↗</a>
+          <a href="#the-lie" class="link-explore" style="font-family: 'Barlow Condensed'; font-size: 12px; font-weight: 600; letter-spacing: 0.18em; color: #444; text-transform: uppercase; border-bottom: 1px solid #333; padding-bottom: 3px;">EXPLORE ↓</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PREMISE -->
+<section class="section-pad" style="background: #fafaf8; padding: 100px 40px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #d01616; text-transform: uppercase; margin-bottom: 36px;">02 · The Premise</p>
+    <p style="font-family: 'Libre Baskerville'; font-size: clamp(17px, 1.8vw, 22px); line-height: 1.85; color: #1a1a1a; max-width: 880px; text-wrap: pretty;">"Employability" is not a skill you lack; it is a story that powerful people tell so they never have to say the true sentence out loud: there are not enough jobs, and there will not be enough jobs, and no one is coming to fix that for you. The word shifts the blame for a structural failure — of the economy, of business, of the state — onto the individual young person, who is then sold the cure by the very people who benefit from the disease.</p>
+    <div style="margin-top: 40px; display: flex; gap: 10px; flex-wrap: wrap;">
+      <span style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.25em; color: #999; text-transform: uppercase; border: 1px solid #ddd; padding: 6px 14px;">SKILLS GAP</span>
+      <span style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.25em; color: #999; text-transform: uppercase; border: 1px solid #ddd; padding: 6px 14px;">STRUCTURAL FAILURE</span>
+      <span style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.25em; color: #999; text-transform: uppercase; border: 1px solid #ddd; padding: 6px 14px;">THE ALIBI</span>
+    </div>
+  </div>
+</section>
+
+<!-- THREE PARTS -->
+<section class="section-pad" style="background: #f0ede6; padding: 100px 40px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #d01616; text-transform: uppercase; margin-bottom: 16px;">03 · Inside The Book</p>
+    <h2 style="font-family: 'Bebas Neue'; font-size: clamp(36px, 5vw, 64px); color: #0c0c0c; margin-bottom: 56px; letter-spacing: 0.02em;">Three Parts. One Argument.</h2>
+    <div class="cards-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; background: #d4d0c8;">
+
+      <!-- THE LIE -->
+      <div id="the-lie" style="background: #fafaf8; padding: 48px 36px; display: flex; flex-direction: column; gap: 0;">
+        <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.3em; color: #d01616; text-transform: uppercase; margin-bottom: 8px;">Part One</p>
+        <h3 style="font-family: 'Bebas Neue'; font-size: 40px; color: #0c0c0c; margin-bottom: 24px; letter-spacing: 0.02em;">The Lie</h3>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; line-height: 1.7; color: #333; font-style: italic; margin-bottom: 20px;">"If the graduates are unemployable, why are twenty-five lakh of them fighting to become peons?"</p>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 28px;">
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">SKILLS GAP</span>
+          <span style="color: #ccc;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">RIGGED NUMBERS</span>
+          <span style="color: #ccc;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">WHO GETS PAID</span>
+          <span style="color: #ccc;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">THE IIT ALIBI</span>
+        </div>
+        <div style="border-left: 2px solid #d01616; padding-left: 18px; margin-bottom: 32px; flex: 1;">
+          <p style="font-family: 'Libre Baskerville'; font-size: 13px; line-height: 1.75; color: #666; font-style: italic;">"In 2025 Rajasthan advertised 53,749 posts for peons... Nearly twenty-five lakh people applied, among them 129 engineers, 393 postgraduates and one chartered accountant. If the most qualified in the room are fighting for the least qualified job in the building, the shortage is not of skills. It is of jobs."</p>
+        </div>
+        <div style="border-top: 1px solid #e0ddd6; padding-top: 24px;">
+          <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 48px; color: #d01616; line-height: 1; margin-bottom: 4px;">24.76 lakh</p>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; color: #999; text-transform: uppercase; margin-bottom: 16px;">applicants for 53,749 peon posts (Rajasthan, 2025)</p>
+          <div style="height: 1px; background: #e0ddd6; margin-bottom: 16px;"></div>
+          <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 48px; color: #0c0c0c; line-height: 1; margin-bottom: 4px;">42%</p>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; color: #999; text-transform: uppercase;">unemployment among graduates under 25, vs ~3% nationally</p>
+        </div>
+      </div>
+
+      <!-- THE TRUTH -->
+      <div id="the-truth" style="background: #0c0c0c; padding: 48px 36px; display: flex; flex-direction: column;">
+        <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.3em; color: #d01616; text-transform: uppercase; margin-bottom: 8px;">Part Two</p>
+        <h3 style="font-family: 'Bebas Neue'; font-size: 40px; color: #fff; margin-bottom: 24px; letter-spacing: 0.02em;">The Truth</h3>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; line-height: 1.7; color: #888; font-style: italic; margin-bottom: 20px;">"If growth is real, why aren't the jobs?"</p>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 28px;">
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #444; text-transform: uppercase;">JOBLESS GROWTH</span>
+          <span style="color: #333;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #444; text-transform: uppercase;">THE FACTORY THAT NEVER CAME</span>
+          <span style="color: #333;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #444; text-transform: uppercase;">THE DEMOGRAPHIC BOMB</span>
+          <span style="color: #333;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #444; text-transform: uppercase;">THE GIG MIRAGE</span>
+        </div>
+        <div style="border-left: 2px solid #d01616; padding-left: 18px; margin-bottom: 32px; flex: 1;">
+          <p style="font-family: 'Libre Baskerville'; font-size: 13px; line-height: 1.75; color: #666; font-style: italic;">"Let me say the sentence the whole establishment has arranged its vocabulary to avoid: there are not enough jobs in India, there have not been for a long time, and there will not be for the foreseeable future."</p>
+        </div>
+        <div style="border-top: 1px solid #1e1e1e; padding-top: 24px;">
+          <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 48px; color: #d01616; line-height: 1; margin-bottom: 4px;">~1 crore</p>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; color: #444; text-transform: uppercase; margin-bottom: 16px;">enter the labour force every year</p>
+          <div style="height: 1px; background: #1e1e1e; margin-bottom: 16px;"></div>
+          <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 48px; color: #fff; line-height: 1; margin-bottom: 4px;">8.7 crore</p>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; color: #444; text-transform: uppercase;">young Indians neither working, studying, nor training (NITI Aayog)</p>
+        </div>
+      </div>
+
+      <!-- THE PLAYBOOK -->
+      <div id="the-playbook" style="background: #fafaf8; padding: 48px 36px; display: flex; flex-direction: column;">
+        <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.3em; color: #d01616; text-transform: uppercase; margin-bottom: 8px;">Part Three</p>
+        <h3 style="font-family: 'Bebas Neue'; font-size: 40px; color: #0c0c0c; margin-bottom: 24px; letter-spacing: 0.02em;">The Playbook</h3>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; line-height: 1.7; color: #333; font-style: italic; margin-bottom: 20px;">"Given that the system will not provide, how do I build a life anyway?"</p>
+        <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 28px;">
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">OWN AN ASSET</span>
+          <span style="color: #ccc;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">SKILLS THAT COMPOUND</span>
+          <span style="color: #ccc;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">BECOME FINDABLE</span>
+          <span style="color: #ccc;">·</span>
+          <span style="font-family: 'Barlow Condensed'; font-size: 9px; font-weight: 700; letter-spacing: 0.2em; color: #aaa; text-transform: uppercase;">BUILD YOUR OWN SAFETY NET</span>
+        </div>
+        <div style="border-left: 2px solid #d01616; padding-left: 18px; margin-bottom: 32px; flex: 1;">
+          <p style="font-family: 'Libre Baskerville'; font-size: 13px; line-height: 1.75; color: #666; font-style: italic;">"A job is rented time: it stops the moment you stop. An asset is something you own that pays whether or not anyone chose you. In an economy of scarce chairs, stop waiting to be hired and build a chair of your own."</p>
+        </div>
+        <div style="border-top: 1px solid #e0ddd6; padding-top: 24px;">
+          <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 48px; color: #d01616; line-height: 1; margin-bottom: 4px;">99 of 100</p>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.15em; color: #999; text-transform: uppercase; margin-bottom: 16px;">lose — and losing says nothing about your worth</p>
+          <div style="height: 1px; background: #e0ddd6; margin-bottom: 16px;"></div>
+          <p style="font-family: 'Libre Baskerville'; font-size: 14px; color: #555; line-height: 1.65; font-style: italic;">Not your fault — and still your responsibility. Hold both.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- NUMBERS -->
+<section id="numbers" class="section-pad" style="background: #0c0c0c; padding: 100px 40px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #d01616; text-transform: uppercase; margin-bottom: 16px;">04 · The Numbers</p>
+    <h2 style="font-family: 'Bebas Neue'; font-size: clamp(36px, 5vw, 64px); color: #fff; margin-bottom: 60px; letter-spacing: 0.02em;">The Numbers That Don't Add Up</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1px; background: #1a1a1a;">
+
+      <div style="background: #0c0c0c; padding: 48px 40px; border: 1px solid #161616;">
+        <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 72px; color: #d01616; line-height: 1; margin-bottom: 16px;">24.76 lakh</p>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; color: #555; line-height: 1.7;">applicants for 53,749 peon posts (Rajasthan, 2025) — including 129 engineers and one chartered accountant</p>
+      </div>
+
+      <div style="background: #0c0c0c; padding: 48px 40px; border: 1px solid #161616;">
+        <div style="display: flex; gap: 24px; align-items: baseline; flex-wrap: wrap; margin-bottom: 16px;">
+          <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 72px; color: #d01616; line-height: 1;">3.1%</p>
+          <div>
+            <p style="font-family: 'Bebas Neue'; font-size: 38px; color: #333; line-height: 1;">9%+</p>
+            <p style="font-family: 'Barlow Condensed'; font-size: 9px; letter-spacing: 0.2em; color: #333; text-transform: uppercase;">CMIE</p>
+          </div>
+          <div>
+            <p style="font-family: 'Bebas Neue'; font-size: 38px; color: #333; line-height: 1;">17%</p>
+            <p style="font-family: 'Barlow Condensed'; font-size: 9px; letter-spacing: 0.2em; color: #333; text-transform: uppercase;">Graduates</p>
+          </div>
+        </div>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; color: #555; line-height: 1.7;">the official unemployment rate (PLFS) — and what counting less generously actually finds</p>
+      </div>
+
+      <div style="background: #0c0c0c; padding: 48px 40px; border: 1px solid #161616;">
+        <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 72px; color: #d01616; line-height: 1; margin-bottom: 16px;">40–50%</p>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; color: #555; line-height: 1.7;">of students unplaced at several new IITs — the most skilled cohort in the country</p>
+      </div>
+
+      <div style="background: #0c0c0c; padding: 48px 40px; border: 1px solid #161616;">
+        <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 72px; color: #d01616; line-height: 1; margin-bottom: 16px;">1 in 5</p>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; color: #555; line-height: 1.7;">PMKVY (flagship skilling scheme) trainees ever placed, on the government's own numbers</p>
+      </div>
+
+      <div style="background: #0c0c0c; padding: 48px 40px; border: 1px solid #161616;">
+        <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 72px; color: #d01616; line-height: 1; margin-bottom: 16px;">8.7 crore</p>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; color: #555; line-height: 1.7;">young Indians NEET — not working, studying, or training (NITI Aayog)</p>
+      </div>
+
+      <div style="background: #0c0c0c; padding: 48px 40px; border: 1px solid #161616;">
+        <p class="stat-num" style="font-family: 'Bebas Neue'; font-size: 72px; color: #d01616; line-height: 1; margin-bottom: 16px;">1 in 1,000</p>
+        <p style="font-family: 'Libre Baskerville'; font-size: 15px; color: #555; line-height: 1.7;">the UPSC success rate — ~10 lakh candidates for ~1,000 posts</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING STATEMENT -->
+<section style="background: #d01616; padding: 120px 40px;">
+  <div style="max-width: 960px; margin: 0 auto; text-align: center;">
+    <p class="closing-text" style="font-family: 'Bebas Neue'; font-size: clamp(28px, 4.5vw, 56px); color: #fff; line-height: 1.1; letter-spacing: 0.02em;">They have been taking young Indians for a ride for thirty years.<br>You are the generation that gets to decide it stops.</p>
+    <div style="margin-top: 56px;">
+      <a href="https://www.amazon.in/dp/B0HG6WB2LG" target="_blank" rel="noopener" class="btn-buy-white" style="background: #fff; color: #d01616; font-family: 'Barlow Condensed'; font-size: 14px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; padding: 18px 44px; display: inline-block;">BUY ON KINDLE ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section-pad" style="background: #fafaf8; padding: 100px 40px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <div class="about-grid" style="display: grid; grid-template-columns: 1fr 2fr; gap: 80px; align-items: start;">
+      <div>
+        <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #d01616; text-transform: uppercase; margin-bottom: 20px;">05 · About the Author</p>
+        <h2 style="font-family: 'Bebas Neue'; font-size: clamp(40px, 5vw, 60px); color: #0c0c0c; line-height: 1; letter-spacing: 0.02em;">Vikas<br>Gupta</h2>
+      </div>
+      <div>
+        <p style="font-family: 'Libre Baskerville'; font-size: clamp(16px, 1.6vw, 19px); line-height: 1.85; color: #333; margin-bottom: 36px; text-wrap: pretty;">Vikas Gupta is a policy commentator and rights advocate whose work centres on the people a system prefers not to count. An alumnus of the Indian Institute of Management, Ahmedabad, he writes and speaks on public policy, economic opportunity, and the institutions that shape young lives.</p>
+        <div style="display: flex; gap: 24px; flex-wrap: wrap;">
+          <a href="https://www.linkedin.com/in/vikas1gupta/" target="_blank" rel="noopener" class="link-linkedin" style="font-family: 'Barlow Condensed'; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #d01616; text-transform: uppercase; border-bottom: 1px solid #d01616; padding-bottom: 2px;">LinkedIn ↗</a>
+          <a href="https://author.vikasgupta.world" target="_blank" rel="noopener" class="link-portfolio" style="font-family: 'Barlow Condensed'; font-size: 12px; font-weight: 700; letter-spacing: 0.18em; color: #888; text-transform: uppercase; border-bottom: 1px solid #ccc; padding-bottom: 2px;">author.vikasgupta.world ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUY / CONTACT -->
+<section id="contact" class="section-pad" style="background: #0c0c0c; padding: 100px 40px;">
+  <div style="max-width: 1280px; margin: 0 auto;">
+    <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 700; letter-spacing: 0.32em; color: #d01616; text-transform: uppercase; margin-bottom: 20px;">06 · Get the Book</p>
+    <h2 style="font-family: 'Bebas Neue'; font-size: clamp(36px, 5vw, 72px); color: #fff; margin-bottom: 12px; line-height: 1; letter-spacing: 0.02em;">There are not enough jobs.</h2>
+    <h2 style="font-family: 'Bebas Neue'; font-size: clamp(36px, 5vw, 72px); color: #444; margin-bottom: 44px; line-height: 1; letter-spacing: 0.02em;">At least you'll know why.</h2>
+    <a href="https://www.amazon.in/dp/B0HG6WB2LG" target="_blank" rel="noopener" class="btn-buy-red" style="background: #d01616; color: #fff; font-family: 'Barlow Condensed'; font-size: 15px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; padding: 20px 52px; display: inline-block; margin-bottom: 80px;">BUY ON KINDLE ↗</a>
+    <div style="border-top: 1px solid #1e1e1e; padding-top: 60px;">
+      <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px;">
+        <div>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.28em; color: #555; text-transform: uppercase; margin-bottom: 16px;">Media Inquiries</p>
+          <p style="font-family: 'Libre Baskerville'; font-size: 16px; color: #666; line-height: 1.75;">For press coverage, interviews, and review copies, reach out via the author's portfolio at <a href="https://author.vikasgupta.world" target="_blank" rel="noopener" class="link-inline-red" style="color: #d01616; border-bottom: 1px solid #d01616; padding-bottom: 1px;">author.vikasgupta.world ↗</a></p>
+        </div>
+        <div>
+          <p style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 700; letter-spacing: 0.28em; color: #555; text-transform: uppercase; margin-bottom: 16px;">Speaking Inquiries</p>
+          <p style="font-family: 'Libre Baskerville'; font-size: 16px; color: #666; line-height: 1.75;">Vikas Gupta speaks on public policy, employment, and economic opportunity. Enquire via <a href="https://www.linkedin.com/in/vikas1gupta/" target="_blank" rel="noopener" class="link-inline-red" style="color: #d01616; border-bottom: 1px solid #d01616; padding-bottom: 1px;">LinkedIn ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background: #080808; padding: 28px 40px; border-top: 1px solid #111;">
+  <div class="footer-inner" style="max-width: 1280px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+    <p style="font-family: 'Barlow Condensed'; font-size: 11px; font-weight: 600; letter-spacing: 0.2em; color: #333; text-transform: uppercase;">© 2026 · All Rights Reserved</p>
+    <nav style="display: flex; gap: 24px; flex-wrap: wrap; align-items: center;">
+      <a href="#the-lie" class="footer-link" style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #333; text-transform: uppercase;">The Lie</a>
+      <a href="#the-truth" class="footer-link" style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #333; text-transform: uppercase;">The Truth</a>
+      <a href="#the-playbook" class="footer-link" style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #333; text-transform: uppercase;">The Playbook</a>
+      <a href="#about" class="footer-link" style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #333; text-transform: uppercase;">About</a>
+      <a href="#contact" class="footer-link" style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #333; text-transform: uppercase;">Contact</a>
+      <a href="https://author.vikasgupta.world" target="_blank" rel="noopener" class="footer-author-link" style="font-family: 'Barlow Condensed'; font-size: 10px; font-weight: 600; letter-spacing: 0.18em; color: #555; text-transform: uppercase;">author.vikasgupta.world ↗</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('mobile-menu-btn');
+    var menu = document.getElementById('mobile-menu');
+
+    btn.addEventListener('click', function () {
+      var isOpen = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
+  })();
+</script>
+</body>
+</html>
